@@ -7,7 +7,7 @@ iPhone'daki Shary uygulamasının Mac eşlikçisi. Aynı Wi-Fi'daki iPhone'dan b
 - Medya kumandası
 - Mac ekranını telefonda izleme, iPhone ekranını Mac'e yansıtma
 
-**İndir:** [Shary.dmg](https://github.com/MehmetAkifff/shary-mac/releases/latest/download/Shary.dmg) (macOS 14 ve üstü, Apple tarafından onaylı)
+**İndir:** [Shary.dmg](https://makif.me/shary/mac/) (macOS 14 ve üstü, Apple tarafından onaylı)
 
 Kurulum: DMG'yi aç, Shary'yi Uygulamalar klasörüne sürükle. İlk açılışta Erişilebilirlik ve Ekran Kaydı izinlerini uygulamanın içinden ver.
 
