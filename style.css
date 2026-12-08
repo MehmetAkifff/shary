@@ -1,0 +1,29 @@
+:root{--a:#3653FF;--fg:#0b0b0f;--mut:#6b6b72;--line:#e3e3e8;--bg:#f2f2f7;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--a:#4D66FF;--fg:#f4f4f7;--mut:#98989f;--line:#26262a;--bg:#000;--card:#1c1c1e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:72px 24px 48px}
+a{color:var(--a);text-decoration:none;font-weight:600}
+.hero img{width:128px;height:128px;border-radius:29px;display:block;box-shadow:0 18px 50px rgba(54,83,255,.28)}
+h1{font-size:64px;line-height:1;letter-spacing:-.035em;margin:28px 0 0}
+.lead{font-size:30px;line-height:1.2;letter-spacing:-.02em;font-weight:700;margin:14px 0 0;max-width:640px}
+.lead span{color:var(--mut)}
+.cta{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.btn{display:inline-block;background:var(--a);color:#fff;padding:15px 26px;border-radius:999px;font-size:17px}
+.note{color:var(--mut);font-size:14px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin:72px 0 0;font-weight:700}
+.rows{list-style:none;margin:8px 0 0;padding:0}
+.rows li{display:grid;grid-template-columns:210px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rows b{font-size:19px;letter-spacing:-.01em}
+.rows span{color:var(--mut)}
+.steps{counter-reset:s;list-style:none;margin:8px 0 0;padding:0}
+.steps li{counter-increment:s;display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
+.steps li::before{content:counter(s);color:var(--a);font-weight:800;font-size:24px;width:18px;font-variant-numeric:tabular-nums}
+.big{font-size:26px;line-height:1.25;letter-spacing:-.02em;font-weight:700;margin:14px 0 0;max-width:620px}
+footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--mut)}
+.prose h1{font-size:44px}
+.prose p,.prose li{color:var(--fg);max-width:640px}
+.prose h3{margin:36px 0 6px;font-size:20px}
+@media(max-width:600px){h1{font-size:48px}.lead{font-size:24px}.rows li{grid-template-columns:1fr;gap:2px}main{padding-top:48px}}

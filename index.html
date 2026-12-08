@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shary: telefonla bilgisayar arasında dosya, pano ve ekran</title>
+<meta name="description" content="Aynı Wi-Fi'daki cihazlar arasında dosya gönder, panoyu paylaş, Mac'i telefondan yönet. Hesap yok, internet yok.">
+<link rel="icon" href="img/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="hero">
+  <img src="img/shary.png" alt="Shary maskotu: dosya taşıyan mavi kağıt uçak">
+  <h1>Shary</h1>
+  <p class="lead">Telefonla bilgisayar arasında dosya, pano ve ekran. <span>İnternete çıkmadan, hesap açmadan.</span></p>
+  <div class="cta" id="cta">
+    <a class="btn" href="mac/">Mac için indir</a>
+    <span class="note">Ücretsiz · macOS 14 ve üstü · Apple tarafından onaylı</span>
+  </div>
+</section>
+
+<h2>Neler yapar</h2>
+<ul class="rows">
+  <li><b>Dosya gönder</b><span>Fotoğraf, video, belge. Aynı Wi-Fi'daki cihaza doğrudan gider, buluta uğramaz.</span></li>
+  <li><b>Tarayıcıdan aktar</b><span>Bilgisayara hiçbir şey kurmadan, telefondaki adresi tarayıcıya yaz, sürükle bırak.</span></li>
+  <li><b>Ortak pano</b><span>Mac'te kopyala, iPhone'da yapıştır. Tersi de olur.</span></li>
+  <li><b>Fare ve klavye</b><span>iPhone trackpad ve klavye olur. Sunumda slaytları telefondan çevir.</span></li>
+  <li><b>Medya kumandası</b><span>Mac'te çalan müziği ya da videoyu koltuktan yönet.</span></li>
+  <li><b>Ekranı yansıt</b><span>iPhone ekranı Mac'te, Mac ekranı iPhone'da.</span></li>
+</ul>
+
+<h2 id="mac">Shary for Mac</h2>
+<p class="big">Fare, klavye, pano ve ekran araçları için Mac'e küçük bir eşlikçi kur. Bir kez kurman yeter.</p>
+<ol class="steps">
+  <li>Shary.dmg dosyasını indir ve aç</li>
+  <li>Shary'yi Uygulamalar klasörüne sürükle</li>
+  <li>iPhone'da Shary, Araçlar'dan bu Mac'i seç, Mac'te izin ver</li>
+</ol>
+<div class="cta"><a class="btn" href="mac/">Shary.dmg indir</a><span class="note">Developer ID ile imzalı ve Apple tarafından notarize edildi</span></div>
+
+<h2>Gizlilik</h2>
+<p class="big">Hesap yok, sunucu yok, takip yok. Dosyaların cihazdan cihaza gider, bizden geçmez. <a href="gizlilik/">Gizlilik politikası</a></p>
+
+<footer>
+  <span>© 2026 Shary</span>
+  <a href="gizlilik/">Gizlilik</a>
+  <a href="https://github.com/MehmetAkifff/shary-mac/issues">Destek</a>
+  <span lang="en">Shary moves files, clipboard and screens between your phone and computer over local Wi-Fi. No account, no cloud.</span>
+</footer>
+</main>
+<script>
+// iPhone'dan gelen ziyaretçiye Mac indirme yerine ne yapacağını söyle.
+if (/iPhone|iPad/.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent))) {
+  document.getElementById('cta').innerHTML = '<span class="note" style="font-size:17px">iPhone uygulaması çok yakında App Store\'da. Mac uygulamasını bilgisayardan indir.</span>';
+} else if (!/Macintosh|Mac OS X/.test(navigator.userAgent)) {
+  document.getElementById('cta').innerHTML = '<a class="btn" href="#mac">Mac uygulaması</a><span class="note">Windows\'ta kurulum gerekmez: Shary\'de Araçlar, Tarayıcıdan aktar</span>';
+}
+</script>
+</body>
+</html>
